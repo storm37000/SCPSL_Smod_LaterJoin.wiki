@@ -4,4 +4,6 @@ Welcome to the SCPSL_Smod_LaterJoin wiki!
 Config Option | Value Type | Default Value | Description
 -- | :--: | :--: | --
 **`lj_time`** | Integer | 30 | amount of time it will allow people to join the round after it has started, -1 for no time limit.
-**`lj_queue`** | Integer list | none(wont change vanilla default) | Overrides vanilla `team_respawn_queue` but uses class IDs and not team IDs. It is not recommended to use this option as it is for legacy support.
+**`lj_FillerTeamQueue`** | Integer list | empty | Allows you to have multiple filler team IDs in a looping list.
+**`lj_InfAutoRespawn`** | Boolean | false | Enable automatic re-spawn mode / deathmatch mode.
+**`lj_InfAutoRespawn_delay`** | Integer | 5 | amount of seconds between re-spawns when deathmatch mode is enabled.
