@@ -11,4 +11,5 @@ Config Option | Value Type | Default Value | Description
 ### Commands
 Command | Arguments | Description
 -- | :--: | --
+**`lj_toggle`** | none | Toggles the Late Joins function of the plugin.
 **`lj_deathmatch`** | none | Toggles deathmatch mode for the current round.
